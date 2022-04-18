@@ -1,5 +1,9 @@
 👋 Hi, I’m @Keerthi Muli
 
+## Monday, April 18,2022
+Started Job2; Created two classes: RankedPageKeerthiMuli and VotingPageKeerthiMuli, as well as a function called Job1Finalizer.
+## Friday, April 15, 2022
+Job1 with group by key is completed
 ## Friday, April 1, 2022
 
 - Updated README.md file for group repo.
