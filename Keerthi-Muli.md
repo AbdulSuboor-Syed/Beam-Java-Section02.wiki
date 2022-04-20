@@ -1,5 +1,8 @@
 👋 Hi, I’m @Keerthi Muli
 
+## Tuesday, April 19,2022
+- Constructors, getters, and setters have been added to the Ranked and Voting classes.
+- Custom Logic is applied (After Job 1 GroupByKey)
 ## Monday, April 18,2022
 Started Job2; Created two classes: RankedPageKeerthiMuli and VotingPageKeerthiMuli, as well as a function called Job1Finalizer.
 ## Friday, April 15, 2022
