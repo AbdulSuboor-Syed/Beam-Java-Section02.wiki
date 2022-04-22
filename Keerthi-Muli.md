@@ -1,5 +1,7 @@
 👋 Hi, I’m @Keerthi Muli
-
+## Wednesday, April 20,2022
+- Completed iterations of job2.
+- Started working on the implementation of job1 Mapper. 
 ## Tuesday, April 19,2022
 - Constructors, getters, and setters have been added to the Ranked and Voting classes.
 - Custom Logic is applied (After Job 1 GroupByKey)
