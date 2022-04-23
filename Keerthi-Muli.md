@@ -1,6 +1,8 @@
 👋 Hi, I’m @Keerthi Muli
+## Friday, April 22,2022
+The constructors, getters, and setters of the Ranked and Voting classes have been reworked.
 ## Wednesday, April 20,2022
-- Completed iterations of job2.
+- Completed adding each iterations of job2.
 - Started working on the implementation of job2 Mapper. 
 ## Tuesday, April 19,2022
 - Constructors, getters, and setters have been added to the Ranked and Voting classes.
