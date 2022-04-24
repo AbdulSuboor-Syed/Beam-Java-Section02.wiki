@@ -1,11 +1,11 @@
 👋 Hi, I’m @Keerthi Muli
-## Friday, April 22,2022
-The constructors, getters, and setters of the Ranked and Voting classes have been reworked.
 ## Sunday, April 24, 2022.
 - Delete Files method has been completed.
 - Completed Job2 Mapper.
 - Completed Job2 Updater.
 ## Wednesday, April 20,2022
+## Friday, April 22,2022
+The constructors, getters, and setters of the Ranked and Voting classes have been reworked.
 - Completed adding each iterations of job2.
 - Started working on the implementation of job2 Mapper. 
 ## Tuesday, April 19,2022
