@@ -3,11 +3,11 @@
 - Delete Files method has been completed.
 - Completed Job2 Mapper.
 - Completed Job2 Updater.
-## Wednesday, April 20,2022
 ## Friday, April 22,2022
-The constructors, getters, and setters of the Ranked and Voting classes have been reworked.
-- Completed adding each iterations of job2.
+- The constructors, getters, and setters of the Ranked and Voting classes have been reworked.
 - Started working on the implementation of job2 Mapper. 
+## Wednesday, April 20,2022
+Completed adding each iterations of job2.
 ## Tuesday, April 19,2022
 - Constructors, getters, and setters have been added to the Ranked and Voting classes.
 - Custom Logic is applied (After Job 1 GroupByKey)
