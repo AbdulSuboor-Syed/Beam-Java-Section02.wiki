@@ -2,7 +2,8 @@
 
 ## Reference Links For Progress In Project ##
 https://github.com/AbdulSuboor-Syed/Beam-Java-Section02/commits/main/Keerthi-Muli-WorkSpace
-
+## Monday, April 25,2022.
+Completed Job2 with all necessary changes successfully.
 ## Sunday, April 24, 2022.
 - Delete Files method has been completed.
 - Completed Job2 Mapper.
