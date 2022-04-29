@@ -1,7 +1,7 @@
 👋 Hi, I’m @Keerthi Muli
 
 ## Reference Links For Progress In Project ##
-https://github.com/AbdulSuboor-Syed/Beam-Java-Section02/commits/main/Keerthi-Muli-WorkSpace
+https://github.com/AbdulSuboor-Syed/Beam-Java-Section02/commits?author=KeerthiMuli
 ## Friday, April 29,2022.
 Completed Job3 Successfully.
 ## Wednesday, April 27,2022.
